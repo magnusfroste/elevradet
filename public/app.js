@@ -52,15 +52,7 @@
 
   function tala(text) {
     if (!S.ljud || !text) return;
-    try { if (window.__rost && window.__rost(text)) return; } catch (e) {}
-    try {
-      if ('speechSynthesis' in window) {
-        var u = new SpeechSynthesisUtterance(text);
-        u.lang = 'sv-SE'; u.rate = 0.96; u.pitch = 1.03;
-        window.speechSynthesis.cancel();
-        window.speechSynthesis.speak(u);
-      }
-    } catch (e) {}
+    try { if (window.__rost) window.__rost(text); } catch (e) {}
   }
 
   /* ---------------- Kotten ---------------- */
@@ -371,7 +363,6 @@
     this.setAttribute('aria-pressed', String(S.ljud));
     this.setAttribute('aria-label', S.ljud ? 'Stäng av ljudet' : 'Sätt på ljudet');
     if (!S.ljud) {
-      try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {}
       try { window.__rostStopp && window.__rostStopp(); } catch (e) {}
       spår('sound_off');
     }
