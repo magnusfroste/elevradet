@@ -76,16 +76,17 @@
           '<path d="M38 12 L64 34 H12 Z" fill="#C4453C"/><rect x="32" y="46" width="12" height="20" rx="2" fill="#8A5A32"/>',
     ute: '<rect x="10" y="36" width="34" height="30" rx="4" fill="#E8DCC6"/>' +
          '<path d="M27 16 L48 36 H6 Z" fill="#1F6FB2"/><rect x="21" y="46" width="12" height="20" rx="2" fill="#8A5A32"/>' +
-         '<circle cx="56" cy="52" r="12" fill="#3E8E5A"/>',
+         '<rect x="53" y="48" width="6" height="18" rx="2" fill="#8A5A32"/><circle cx="56" cy="40" r="12" fill="#3E8E5A"/>',
     matsal: '<circle cx="34" cy="38" r="21" fill="#fff" stroke="#C9BEA8" stroke-width="3"/>' +
             '<circle cx="34" cy="38" r="11" fill="#F2B01E"/>' +
-            '<path d="M60 18 v40 M66 18 v40" stroke="#8A8F96" stroke-width="4" stroke-linecap="round"/>',
-    bok: '<rect x="10" y="20" width="24" height="38" rx="3" fill="#1F6FB2"/>' +
-         '<rect x="38" y="20" width="24" height="38" rx="3" fill="#4C93CC"/>' +
-         '<path d="M20 28 h6 M20 36 h6 M48 28 h6 M48 36 h6" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
-    boll: '<circle cx="38" cy="38" r="22" fill="#F2B01E"/>' +
-          '<path d="M38 16 v44 M16 38 h44" stroke="#C4453C" stroke-width="3"/>' +
-          '<circle cx="38" cy="38" r="8" fill="#C4453C"/>',
+            '<path d="M60 18 v10 M64 18 v10 M68 18 v10 M60 28 q4 4 8 0 M64 30 v28" stroke="#8A8F96" stroke-width="2.6" fill="none" stroke-linecap="round"/>' +
+            '<path d="M6 58 V22 q8 6 8 20 l-3 2 v14" stroke="#8A8F96" stroke-width="3" fill="#8A8F96" stroke-linejoin="round" stroke-linecap="round"/>',
+    bok: '<path d="M6 22 Q22 16 38 24 Q54 16 70 22 V60 Q54 54 38 62 Q22 54 6 60 Z" fill="#1F6FB2"/>' +
+         '<path d="M10 20 Q24 14 38 22 V58 Q24 50 10 56 Z M66 20 Q52 14 38 22 V58 Q52 50 66 56 Z" fill="#fff" stroke="#C9BEA8" stroke-width="1.5"/>' +
+         '<path d="M16 28 Q24 25 32 29 M16 36 Q24 33 32 37 M16 44 Q24 41 32 45 M44 29 Q52 25 60 28 M44 37 Q52 33 60 36 M44 45 Q52 41 60 44" stroke="#4C93CC" stroke-width="2.4" fill="none" stroke-linecap="round"/>',
+    boll: '<clipPath id="ikonBoll"><circle cx="38" cy="38" r="22"/></clipPath><circle cx="38" cy="38" r="22" fill="#fff"/>' +
+          '<g clip-path="url(#ikonBoll)" fill="#2E2A26"><path d="M38.0 30.0 L45.6 35.5 L42.7 44.5 L33.3 44.5 L30.4 35.5 Z"/><path d="M38.0 20.6 L32.6 16.8 L34.7 10.4 L41.3 10.4 L43.4 16.8 Z M54.5 32.6 L56.6 26.3 L63.2 26.3 L65.2 32.6 L59.9 36.5 Z M48.2 52.1 L54.8 52.1 L56.8 58.4 L51.5 62.2 L46.2 58.4 Z M27.8 52.1 L29.8 58.4 L24.5 62.2 L19.2 58.4 L21.2 52.1 Z M21.5 32.6 L16.1 36.5 L10.8 32.6 L12.8 26.3 L19.4 26.3 Z"/></g>' +
+          '<path d="M38.0 30.0 L38.0 23.0 M45.6 35.5 L52.3 33.4 M42.7 44.5 L46.8 50.1 M33.3 44.5 L29.2 50.1 M30.4 35.5 L23.7 33.4" stroke="#2E2A26" stroke-width="2"/><circle cx="38" cy="38" r="22" fill="none" stroke="#2E2A26" stroke-width="3"/>',
     blomma: '<circle cx="38" cy="22" r="9" fill="#E27AA0"/><circle cx="24" cy="34" r="9" fill="#E27AA0"/>' +
             '<circle cx="52" cy="34" r="9" fill="#E27AA0"/><circle cx="28" cy="50" r="9" fill="#E27AA0"/>' +
             '<circle cx="48" cy="50" r="9" fill="#E27AA0"/><circle cx="38" cy="38" r="7" fill="#F2B01E"/>' +
@@ -101,7 +102,8 @@
             '<path d="M38 24 v14 l10 7" stroke="#C4453C" stroke-width="4" fill="none" stroke-linecap="round"/>',
     cykel: '<circle cx="22" cy="48" r="12" fill="none" stroke="#2E2A26" stroke-width="3"/>' +
            '<circle cx="54" cy="48" r="12" fill="none" stroke="#2E2A26" stroke-width="3"/>' +
-           '<path d="M22 48 L34 30 H46 L54 48 M34 30 L44 48" stroke="#1F6FB2" stroke-width="3" fill="none" stroke-linecap="round"/>'
+           '<path d="M22 48 L34 30 H46 L54 48 M34 30 L44 48 L22 48 M33 30 L30 22 M46 30 L44 20" stroke="#1F6FB2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+           '<path d="M25 21 H36 M40 20 H50" stroke="#2E2A26" stroke-width="4" stroke-linecap="round"/>'
   };
 
   function ikonSVG(namn) {
